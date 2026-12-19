@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-rupee-brief.pages.dev/sitemap.xml
