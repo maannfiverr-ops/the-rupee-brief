@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">The Rupee Brief — money, markets and meaning</title>
+<desc id="desc">An editorial illustration of The Rupee Brief masthead beside a rising line connecting three ideas: markets, money and people.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eceee5"/><stop offset="1" stop-color="#dfe5d8"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20382e"/><stop offset="1" stop-color="#14251f"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#1a2b23" flood-opacity=".16"/></filter>
+</defs>
+<rect width="1200" height="720" fill="url(#bg)"/>
+<circle cx="1040" cy="111" r="170" fill="#c7e43b" opacity=".16"/>
+<path d="M0 584c180-105 323 17 492-45 154-56 251-201 418-142 132 47 201-8 290-64v387H0z" fill="#cdd7c9" opacity=".56"/>
+<g filter="url(#shadow)">
+ <rect x="72" y="88" width="624" height="500" rx="4" fill="#fbfaf5"/>
+ <path d="M72 88h624v24H72z" fill="#b84e3c"/>
+ <rect x="112" y="137" width="51" height="51" fill="none" stroke="#17251f" stroke-width="2"/>
+ <path d="M158 179v13h13" fill="none" stroke="#bd9858" stroke-width="3"/>
+ <text x="137.5" y="174" text-anchor="middle" font-family="Georgia,serif" font-size="31" fill="#b84e3c">₹</text>
+ <text x="187" y="160" font-family="Georgia,serif" font-size="27" font-weight="bold" letter-spacing="-1.5" fill="#18251f">THE RUPEE BRIEF</text>
+ <text x="188" y="181" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.2" fill="#6a776e">MARKETS, EXPLAINED WITH CONTEXT</text>
+ <path d="M112 223h544" stroke="#d5d9d1"/>
+ <text x="112" y="273" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#b84e3c">THE IDEA</text>
+ <text x="112" y="329" font-family="Georgia,serif" font-size="44" fill="#17251f">Money makes more</text>
+ <text x="112" y="378" font-family="Georgia,serif" font-size="44" fill="#17251f">sense with context.</text>
+ <text x="112" y="423" font-family="Arial,sans-serif" font-size="16" fill="#667269">Clear explanations for the choices behind</text>
+ <text x="112" y="448" font-family="Arial,sans-serif" font-size="16" fill="#667269">markets and everyday money.</text>
+ <path d="M112 494h544" stroke="#d5d9d1"/>
+ <text x="112" y="531" font-family="monospace" font-size="10" letter-spacing="1.2" fill="#68756c">INDEPENDENT · INDIA · EXPLAINED</text>
+</g>
+<g transform="translate(762 170)">
+ <rect width="358" height="368" rx="5" fill="url(#panel)"/>
+ <text x="30" y="45" font-family="monospace" font-size="10" letter-spacing="2" fill="#c9e43a">CONNECT THE DOTS</text>
+ <path d="M39 265C88 248 103 202 155 212s56 24 97-35 55 9 83-51" fill="none" stroke="#c9e43a" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="39" cy="265" r="7" fill="#c9e43a"/><circle cx="155" cy="212" r="7" fill="#c9e43a"/><circle cx="252" cy="177" r="7" fill="#c9e43a"/><circle cx="335" cy="126" r="7" fill="#c9e43a"/>
+ <path d="M39 286h296M39 316h296" stroke="#9ba99e" stroke-dasharray="2 9" opacity=".45"/>
+ <text x="39" y="344" font-family="monospace" font-size="9" letter-spacing="1" fill="#aebbb0">MARKETS · MONEY · PEOPLE</text>
+ <g font-family="Arial,sans-serif" font-size="10" letter-spacing="1" fill="#e7ece4">
+  <rect x="30" y="77" width="80" height="29" rx="14" fill="#ffffff0c" stroke="#ffffff35"/><text x="70" y="95" text-anchor="middle">MARKETS</text>
+  <rect x="136" y="77" width="73" height="29" rx="14" fill="#ffffff0c" stroke="#ffffff35"/><text x="172" y="95" text-anchor="middle">MONEY</text>
+  <rect x="234" y="77" width="94" height="29" rx="14" fill="#ffffff0c" stroke="#ffffff35"/><text x="281" y="95" text-anchor="middle">PEOPLE</text>
+ </g>
+</g>
+<path d="M674 432c53 6 57-12 94-22" fill="none" stroke="#b84e3c" stroke-width="2" stroke-dasharray="3 7"/>
+<circle cx="674" cy="432" r="5" fill="#b84e3c"/>
+<text x="72" y="650" font-family="monospace" font-size="10" letter-spacing="1.7" fill="#617067">A READER’S GUIDE TO THE RUPEE BRIEF</text>
+<text x="1127" y="650" text-anchor="end" font-family="monospace" font-size="10" letter-spacing="1.7" fill="#617067">01 / 01</text>
+</svg>
